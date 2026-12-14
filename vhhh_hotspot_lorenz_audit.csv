@@ -1,0 +1,33 @@
+hotspot_id,n_stops,total_stop_s,median_stop_s,max_stop_s,dominant_zone,dominant_cat,share_of_total
+1,8217,572612.0,41.0,11658.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.6834946542670969
+8,1066,99592.0,75.0,978.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.1188773543128134
+2,854,52355.0,46.0,390.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.06249321115197351
+13,224,25617.0,104.0,318.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.03057756833311251
+0,260,20604.0,58.0,1497.0,South-West / Business Apron,Taxiway Conflict / Separation Hold,0.024593832920929468
+11,138,10711.0,83.5,257.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.012785116696567438
+4,297,10249.0,22.0,332.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.012233653349184921
+7,149,9895.0,50.0,447.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.011811103511580134
+9,51,5498.0,81.0,380.0,Midfield / West Concourse,Taxiway Conflict / Separation Hold,0.006562652562573782
+21,88,5367.0,39.0,272.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.00640628524978783
+23,36,3659.0,77.0,365.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.004367541965525185
+16,51,3619.0,70.0,349.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.004319796221163063
+5,51,2818.0,49.0,126.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.003363687690311553
+18,67,2737.0,35.0,96.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.003267002557978254
+14,12,1659.0,117.0,255.0,3RS North / Remote Stands,Taxiway Conflict / Separation Hold,0.001980254747419044
+19,31,1469.0,48.0,89.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0017534624616989606
+28,30,1275.0,40.0,100.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.001521895601542665
+15,9,1010.0,126.0,196.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0012055800451436012
+20,7,958.0,151.0,171.0,South-West / Business Apron,Taxiway Conflict / Separation Hold,0.0011435105774728416
+6,17,945.0,58.0,126.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0011279932105551518
+17,21,632.0,30.0,55.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0007543827609215406
+24,13,558.0,44.0,141.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0006660531338516134
+12,7,542.0,65.0,171.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0006469548361067643
+10,6,510.0,81.0,196.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.000608758240617066
+26,9,506.0,35.0,139.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0006039836661808537
+3,7,457.0,82.0,116.0,3RS North / Remote Stands,Taxiway Conflict / Separation Hold,0.0005454951293372533
+29,6,445.0,67.0,162.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0005311714060286164
+30,6,435.0,87.5,123.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0005192349699380857
+27,8,418.0,28.0,161.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0004989430285841835
+25,6,358.0,32.0,134.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.0004273244120409993
+31,9,160.0,14.0,40.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.00019098297744849128
+22,9,101.0,11.0,13.0,Unassigned / Remote,Taxiway Conflict / Separation Hold,0.00012055800451436012
